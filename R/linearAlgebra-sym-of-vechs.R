@@ -24,8 +24,10 @@
 #' @family Symmetric Functions
 #' @keywords linearAlgebra symmetric
 #' @export
-SymofVechs <- function(x,
-                       diags) {
+SymofVechs <- function(
+  x,
+  diags
+) {
   .SymofVechs(
     x = x,
     k = .CheckVechs(

@@ -25,10 +25,12 @@
 #' @family Decomposition Functions
 #' @keywords linearAlgebra decomposition internal
 #' @noRd
-.Chol <- function(x,
-                  pivot = FALSE,
-                  tol = -1,
-                  ...) {
+.Chol <- function(
+  x,
+  pivot = FALSE,
+  tol = -1,
+  ...
+) {
   out <- tryCatch(
     expr = {
       chol(

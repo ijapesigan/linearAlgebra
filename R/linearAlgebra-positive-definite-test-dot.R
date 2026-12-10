@@ -33,8 +33,10 @@
 #' @family Linear Algebra Functions
 #' @keywords linearAlgebra test internal
 #' @noRd
-.TestPositiveDefinite <- function(eigen,
-                                  tol = 1e-06) {
+.TestPositiveDefinite <- function(
+  eigen,
+  tol = 1e-06
+) {
   all(
     eigen$values > tol * abs(
       x = eigen$values[1L]

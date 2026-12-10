@@ -34,10 +34,12 @@
 #' @family Linear Algebra Functions
 #' @keywords linearAlgebra test internal
 #' @noRd
-.TestPositiveDefinite2 <- function(x,
-                                   pivot = FALSE,
-                                   tol = -1,
-                                   ...) {
+.TestPositiveDefinite2 <- function(
+  x,
+  pivot = FALSE,
+  tol = -1,
+  ...
+) {
   out <- tryCatch(
     expr = {
       chol(

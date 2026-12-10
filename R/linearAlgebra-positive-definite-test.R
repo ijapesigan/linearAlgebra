@@ -39,8 +39,10 @@
 #' @family Linear Algebra Functions
 #' @keywords linearAlgebra test
 #' @export
-TestPositiveDefinite <- function(x,
-                                 tol = 1e-06) {
+TestPositiveDefinite <- function(
+  x,
+  tol = 1e-06
+) {
   stopifnot(
     TestSymmetric(x = x)
   )

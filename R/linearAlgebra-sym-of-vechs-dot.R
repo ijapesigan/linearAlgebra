@@ -24,9 +24,11 @@
 #' @family Symmetric Functions
 #' @keywords linearAlgebra symmetric internal
 #' @noRd
-.SymofVechs <- function(x,
-                        k,
-                        diags) {
+.SymofVechs <- function(
+  x,
+  k,
+  diags
+) {
   out <- matrix(
     data = 0,
     nrow = k,

@@ -1,8 +1,7 @@
 ## ---- test-linearAlgebra-d-mat-dot
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     message(text)
 
@@ -38,8 +37,7 @@ lapply(
 ## ---- test-linearAlgebra-d-mat-dot-reference
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     message(text)
     # the code of linearAlgebra 0.0.4, kept as the reference

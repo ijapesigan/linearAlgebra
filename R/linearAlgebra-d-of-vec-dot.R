@@ -22,9 +22,11 @@
 #' @family Scaling Functions
 #' @keywords linearAlgebra scaling internal
 #' @noRd
-.DofVec <- function(x,
-                    center,
-                    mat = TRUE) {
+.DofVec <- function(
+  x,
+  center,
+  mat = TRUE
+) {
   out <- x - center
   if (mat) {
     out <- matrix(
