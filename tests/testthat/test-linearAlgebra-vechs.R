@@ -1,8 +1,7 @@
 ## ---- test-linearAlgebra-vechs
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     message(text)
 
@@ -23,8 +22,7 @@ lapply(
 ## ---- test-linearAlgebra-vechs-error
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     message(text)
     testthat::test_that(

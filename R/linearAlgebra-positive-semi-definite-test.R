@@ -48,8 +48,10 @@
 #' @family Linear Algebra Functions
 #' @keywords linearAlgebra test
 #' @export
-TestPositiveSemiDefinite <- function(x,
-                                     tol = 1e-06) {
+TestPositiveSemiDefinite <- function(
+  x,
+  tol = 1e-06
+) {
   stopifnot(
     TestSymmetric(x = x)
   )

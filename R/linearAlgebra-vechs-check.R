@@ -20,8 +20,10 @@
 #' @family Vectorization Functions
 #' @keywords linearAlgebra vectorization internal
 #' @noRd
-.CheckVechs <- function(x,
-                        diags = NULL) {
+.CheckVechs <- function(
+  x,
+  diags = NULL
+) {
   stopifnot(
     is.vector(x = x)
   )
